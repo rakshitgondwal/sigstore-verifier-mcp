@@ -1,0 +1,6 @@
+# Compiled binary
+/sigstore-verifier-mcp
+
+# Editor / OS cruft
+.DS_Store
+*.swp
